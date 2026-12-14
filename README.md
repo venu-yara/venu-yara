@@ -27,6 +27,7 @@ Before Humana, I added AI features to FMC's order-management modernization and s
 
 ---
 
+<!-- Featured projects: hidden for now. Remove this comment wrapper to show the section again.
 ## Featured projects
 
 | Project | What it is | Highlights |
@@ -36,6 +37,7 @@ Before Humana, I added AI features to FMC's order-management modernization and s
 | **[hnsw-lite](https://github.com/venu-yara/hnsw-lite)** | HNSW vector search written from scratch in Python + NumPy, the algorithm behind most vector databases | **0.968 recall@10** while computing only **1.6%** of the distances that exact search needs, with benchmarks that report the tradeoffs honestly |
 
 ---
+-->
 
 ## Skills
 
