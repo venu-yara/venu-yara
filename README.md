@@ -1,11 +1,11 @@
 <div align="center">
-  <h1>Venugopal Yara</h1>
-  <h3>Principal Software Engineer | AI Platforms, Distributed Systems &amp; Cloud Architecture</h3>
+  <h1>Venu Yara</h1>
+  <h3>Principal Software Engineer | Generative AI, Agentic AI, Machine Learning &amp; Distributed Systems</h3>
   <p><strong>Louisville, KY</strong> | Remote, United States | <strong>US Citizen</strong></p>
   <img src="https://komarev.com/ghpvc/?username=venu-yara&label=Profile%20Views&color=2370f5&style=flat-square" alt="Profile Views" />
   <br/><br/>
   <a href="https://www.toptal.com/developers/resume/venu-yara#NVRzKZ"><img src="https://img.shields.io/badge/Hire_me_on-Toptal-00c3ff?style=for-the-badge&logo=toptal&logoColor=white" alt="Hire me on Toptal" /></a>
-  <a href="https://linkedin.com/in/venugopal-yara-387358264/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/venugopal-yara-387358264/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:venu.yara212@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>
 
@@ -13,17 +13,17 @@
 
 ## About me
 
-Principal software engineer with **16+ years** building enterprise systems in **Java and Python**. For the last 4 years I have led AI and data platform engineering for **Humana's Medicare Star Ratings** program through Tata Consultancy Services: I set the architecture across 3 teams (18 engineers), lead the 5-engineer core platform team, and still ship code myself, including a **RAG assistant** used by 65 analysts, **LLM agents with guardrails**, and an **event-driven Kafka pipeline**.
+Principal software engineer with **16+ years** in enterprise software, specializing in **Generative AI, Agentic AI, Machine Learning and Distributed Systems**. My background is in **Python, RAG, LLM orchestration, predictive analytics and cloud-native architecture** across healthcare, agriculture and logistics.
 
-Before Humana, I added AI features to FMC's order-management modernization and spent 4.5 years as a senior engineer on UPS shipment data services. I am strongest at work that needs **careful verification**: evaluation frameworks that catch regressions before release, reproducing production failures as tests, and reviewing AI-written code as rigorously as my own.
+I design and deploy production AI applications with an emphasis on **scalability, security, evaluation and reliability**, and I combine hands-on engineering with architectural leadership, technical mentorship and stakeholder collaboration to turn complex business problems into practical, maintainable AI solutions.
 
 **Highlights**
 
-- RAG assistant and two production LLM agents: analysts' lookup time down **70%**; data-quality triage time to first diagnosis from ~40 minutes to **under 10**
-- Moved the ratings pipeline from nightly batch to **Kafka events** with no customer-facing downtime, reaching p95 freshness of **15 minutes or less**
-- Cut model cost from **$38.40 to $20.70** per 1,000 requests through model routing, prompt trimming and caching, with no loss in evaluation scores
-- Raised held-out faithfulness of AI answers from **80% to 90%** with an evaluation framework that has caught **11 regressions** before release
-- Cut average incident resolution from ~3 hours to **50 minutes** with runbooks, tracing and reproducible failure tests
+- Built a **Care Management Copilot** at Humana (Python, FastAPI, Azure OpenAI, LangGraph) that cut member review preparation from ~25 to **9 minutes**
+- Raised RAG retrieval recall from **0.71 to 0.89** with semantic chunking, hybrid search, metadata filtering and reranking
+- Cut unsupported AI claims from **11% to 2%** with automated evaluation (RAGAS, golden datasets, LLM-as-a-Judge), grounding and citation validation
+- Forecast pest pressure 7 days ahead at FMC, giving advisers about **4 days of warning instead of 1**
+- Helped cut route optimization time at UPS from **48 to 9 seconds** per route across ~4,800 routes a day
 
 ---
 
@@ -41,56 +41,70 @@ Before Humana, I added AI features to FMC's order-management modernization and s
 
 ## Skills
 
-**Architecture &amp; leadership:** system and platform architecture · design review · technical roadmaps · estimation and milestones · mentoring · stakeholder communication  
-**AI &amp; LLM systems:** RAG · tool-calling agents · LangGraph · Model Context Protocol (MCP) · Azure OpenAI · prompt engineering · evaluation (golden sets, LLM-as-a-judge) · guardrails · PHI redaction · model routing and caching  
-**Backend &amp; distributed systems:** Java · Spring Boot · Python · FastAPI · REST / SOAP APIs · OpenAPI · Kafka · JMS / ActiveMQ · Drools · idempotency, retries and checkpointing  
-**AI / ML (earlier roles):** AWS Textract · SageMaker · LightGBM · spaCy · demand forecasting · document extraction  
-**Data:** PostgreSQL (pgvector, PgBouncer) · SQL Server · Oracle · PL/SQL · Redis  
-**Cloud &amp; operations:** Azure (AKS, Azure OpenAI, Entra ID, Key Vault, private endpoints) · AWS (EC2, RDS, S3, SQS, Lambda, SageMaker, Textract, CloudWatch) · Docker · Jenkins · OpenTelemetry · Dynatrace · Splunk · SonarQube  
-**Quality:** code review · Pytest · JUnit · Mockito · Postman · JMeter · LoadRunner · verification of AI-written code
+**Languages:** Python · SQL · Java · JavaScript · PHP  
+**Generative AI &amp; LLMs:** Azure OpenAI · LLM APIs · prompt engineering · tool calling · structured outputs · context management · grounding · AI guardrails  
+**Agentic AI:** LangGraph · LangChain · multi-step workflows · conditional routing · parallel tool execution · conversational memory · checkpointing · human-in-the-loop · MCP (PoC)  
+**RAG &amp; retrieval:** pgvector · vector search · embeddings · semantic and hybrid search · semantic chunking · metadata filtering · reranking · citation validation  
+**Machine learning &amp; computer vision:** XGBoost · Scikit-learn · PyTorch · Faster R-CNN · predictive modeling · feature engineering · probability calibration · object detection  
+**MLOps &amp; LLMOps:** MLflow · RAGAS · LLM-as-a-Judge · golden datasets · model evaluation · experiment tracking · model versioning · drift detection · AI observability  
+**Backend:** FastAPI · Django REST Framework · Spring · REST / SOAP APIs · Pydantic · asyncio · microservices · event-driven architecture  
+**Data &amp; databases:** Azure Databricks · Apache Kafka · Pandas · NumPy · PostgreSQL · PostGIS · Redis · MySQL · Oracle · ETL pipelines · data modeling · query optimization  
+**Messaging &amp; distributed processing:** RabbitMQ · Celery · Azure Service Bus · event streaming · idempotency · concurrency control · fault tolerance  
+**Cloud &amp; DevOps:** Azure · AWS · AKS · ECS · S3 · Docker · Kubernetes · Helm · Terraform · Jenkins · Git · CI/CD  
+**Testing &amp; observability:** Pytest · JUnit · integration and regression testing · OpenTelemetry · Prometheus · Grafana · Azure Application Insights · CloudWatch · root cause analysis  
+**AI security &amp; governance:** OAuth 2.0 · RBAC · PHI protection · data isolation · audit logging · secure coding · responsible AI practices  
+**Architecture &amp; leadership:** enterprise AI architecture · system design · technical strategy · architecture reviews · engineering mentorship · stakeholder engagement  
+**Domains:** healthcare and health insurance · care management · precision agriculture · predictive forecasting · logistics and route optimization · order management · field service
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
 
 ---
 
 ## Experience
 
-**Principal Software Engineer, Tata Consultancy Services (Client: Humana)** · *Aug 2022 – present* · Louisville, KY  
-STARS, the Medicare Star Ratings data and AI platform. I set the architecture and technical roadmap across 3 teams (18 engineers), lead the 5-engineer core platform team, and chair the program's design review panel. I designed and built the RAG assistant (FastAPI, PostgreSQL with pgvector, Azure OpenAI), a data-quality triage agent, a LangGraph analyst workflow agent, and the shared agent runtime and guardrail layer; wrapped four internal systems as MCP servers; and led the move of the ratings pipeline from nightly batch to Kafka events.
+**Principal Software Engineer – AI &amp; Data Platforms, Humana** · *Aug 2022 – present* · Remote  
+Member Risk Prediction &amp; AI-Assisted Care Management. I lead the architecture of an enterprise AI platform for readmission prediction, member risk stratification and AI-assisted care management, and lead a 6-engineer platform team. I built a Care Management Copilot with LangGraph agentic workflows and human-in-the-loop approval, RAG pipelines on PostgreSQL and pgvector, and automated AI evaluation with RAGAS and LLM-as-a-Judge, and I integrated readmission models from Azure Databricks and MLflow scoring about 3,000 discharges a day.
 
-**Senior AI Engineer, FMC Corporation** · *Jun 2021 – Jun 2022* · Remote  
-Order-management modernization for distributors. I built a purchase-order extraction service with AWS Textract and spaCy that drafted 62% of orders automatically, and a LightGBM demand forecasting model on SageMaker that cut forecast error from 28% to 17%. I also moved order entry and pricing into Spring Boot services on AWS and built the team's fault-tolerant Java client library.
+**Senior AI Engineer, FMC Corporation** · *Jun 2021 – Jul 2022* · Remote  
+Arc™ Farm Intelligence, a predictive pest monitoring and forecasting platform. I built Python feature pipelines and XGBoost models that forecast pest pressure 7 days ahead, prototyped insect detection with PyTorch and Faster R-CNN, and delivered risk scores through FastAPI services to a mobile app used by about 400 advisers, with MLflow tracking and Docker on AWS ECS.
 
-**Senior Software Engineer, UPS** · *Dec 2016 – Jun 2021* · Louisville, KY  
-Transportation Data Services. I split a legacy WebLogic shipment-data application into Spring Boot REST services, wrote interface specifications for 15 consuming applications at 99.9% uptime, and designed JMS/ActiveMQ messaging around the Drools rules engine. I also maintained a C++ rating library called through JNI, cut a nightly PL/SQL batch from 5.5 to 2.5 hours, and mentored 3 junior engineers.
+**Senior Backend Engineer – AI Products, UPS** · *Dec 2016 – Jun 2021* · Louisville, KY  
+ORION (On-Road Integrated Optimization and Navigation). I designed Python microservices for last-mile route optimization covering about 4,800 routes a day, built Kafka pipelines for scans, GPS and traffic events, and spread optimization across Celery and RabbitMQ workers, helping cut optimization time per route from 48 to 9 seconds.
 
-**Software Engineer, SVS Technologies Limited** · *Apr 2013 – May 2015* · Remote, United States  
-Application development for US insurance and retail clients: a policy-servicing portal (Spring MVC, Hibernate), REST and SOAP integrations with policy and billing systems, and an order-tracking and returns module. From 2014 I led a 3-person module team.
+**Senior Software Engineer, SVS Technology** · *Apr 2013 – Nov 2016* · Remote  
+Enterprise order management modernization. I built a modular Java and Spring application that replaced a 1990s desktop system, cutting order entry from about 6 to 2.5 minutes, designed the Oracle schemas, and migrated all 48,000 legacy orders.
 
-**Software Engineer, V-Soft Consulting Group, Inc.** · *Aug 2010 – Mar 2013* · Remote, United States  
-Java/J2EE modules for a US healthcare client's provider credentialing portal, SOAP claim-status services used by 3 partner systems, and SQL Server features for a staffing client.
+**Software Engineer, V-Soft Consulting Group** · *Apr 2010 – Mar 2013* · Remote  
+Mobile booking and field service web application for a home repair client, built with PHP, JavaScript, jQuery and MySQL. Responsive design and a shorter booking form raised completed bookings from 38% to 71% of those started.
 
 ---
 
-## Education &amp; certifications
+## Education
 
-- **M.S. Computer Science**, Northwestern Polytechnic University (now San Francisco Bay University), Fremont, CA (2016)
+- **M.S. Computer Science**, San Francisco Bay University (formerly Northwestern Polytechnic University) (2015 – 2016)
+- **B.S. Computer Science**, JNTUH College of Engineering Hyderabad (2004 – 2009)
+
+<!-- Certifications: not on the current resume, hidden for now. Remove this comment wrapper to show them again.
+## Certifications
+
 - **AWS Certified Solutions Architect – Associate**, Amazon Web Services
 - **Microsoft Certified: Azure Administrator Associate (AZ-104)**, Microsoft
+-->
 
 ---
 
 <div align="center">
-  <em>Open to principal and staff engineering roles in AI platforms, distributed systems and cloud architecture: full-time or contract.</em>
+  <em>Open to principal and staff engineering roles in generative AI, agentic AI, machine learning and distributed systems: full-time or contract.</em>
 </div>
